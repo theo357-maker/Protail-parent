@@ -1,0 +1,286 @@
+{
+  "name": "Portail Parent - CS la Colombe",
+  "short_name": "Portail Parent",
+  "description": "Application de suivi scolaire pour les parents du Complexe Scolaire la Colombe",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#3498db",
+  "theme_color": "#3498db",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "fr",
+  "dir": "ltr",
+  "categories": ["education", "productivity", "utilities"],
+  
+  "icons": [
+    {
+      "src": "icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-256x256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  
+  "screenshots": [
+    {
+      "src": "/screenshots/dashboard-mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tableau de bord mobile"
+    },
+    {
+      "src": "/screenshots/grades-mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Notes des élèves"
+    },
+    {
+      "src": "/screenshots/presence-mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Suivi des présences"
+    },
+    {
+      "src": "/screenshots/dashboard-desktop.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Tableau de bord desktop"
+    },
+    {
+      "src": "/screenshots/payments-desktop.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Gestion des paiements"
+    }
+  ],
+  
+  "shortcuts": [
+    {
+      "name": "Tableau de bord",
+      "short_name": "Dashboard",
+      "description": "Accéder au tableau de bord",
+      "url": "/#dashboard",
+      "icons": [
+        {
+          "src": "/icons/dashboard-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Notes des enfants",
+      "short_name": "Notes",
+      "description": "Voir les notes des enfants",
+      "url": "/#grades",
+      "icons": [
+        {
+          "src": "/icons/grades-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Présences & Incidents",
+      "short_name": "Présences",
+      "description": "Suivre les présences et incidents",
+      "url": "/#presence-incidents",
+      "icons": [
+        {
+          "src": "/icons/presence-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Paiements",
+      "short_name": "Paiements",
+      "description": "Gérer les paiements scolaires",
+      "url": "/#payments",
+      "icons": [
+        {
+          "src": "/icons/payments-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [
+        {
+          "name": "files",
+          "accept": ["image/*", ".pdf", ".doc", ".docx"]
+        }
+      ]
+    }
+  },
+  
+  "protocol_handlers": [
+    {
+      "protocol": "web+cslacolombe",
+      "url": "/?protocol=%s"
+    }
+  ],
+  
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.cslacolombe.parentportal",
+      "id": "com.cslacolombe.parentportal"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/id1234567890"
+    }
+  ],
+  
+  "prefer_related_applications": false,
+  
+  "iarc_rating_id": "e10bb9c2-8e4e-4f4a-bc3a-123456789012",
+  
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  
+  "launch_handler": {
+    "client_mode": "auto"
+  },
+  
+  "handle_links": "preferred",
+  
+  "permissions": [
+    "notifications",
+    "geolocation",
+    "camera"
+  ],
+  
+  "file_handlers": [
+    {
+      "action": "/upload",
+      "accept": {
+        "image/*": [".jpg", ".jpeg", ".png", ".gif"],
+        "application/pdf": [".pdf"],
+        "application/msword": [".doc", ".docx"]
+      }
+    }
+  ],
+  
+  "serviceworker": {
+    "src": "/sw.js",
+    "scope": "/",
+    "type": "classic",
+    "update_via_cache": "none"
+  },
+  
+  "features": [
+    "Cross Platform",
+    "fast",
+    "simple",
+    "Offline Capable",
+    "Push Notifications"
+  ],
+  
+  "suggested_name": "CS la Colombe Parents",
+  
+  "id": "/?source=pwa",
+  
+  "protocol_handlers": [
+    {
+      "protocol": "mailto",
+      "url": "/contact?email=%s"
+    }
+  ],
+  
+  "note_taking": {
+    "new_note_url": "/notes/new"
+  },
+  
+  "display_mode": "standalone",
+  
+  "background": {
+    "scripts": ["/js/background.js"],
+    "persistent": false
+  },
+  
+  "externally_connectable": {
+    "matches": [
+      "https://*.cslacolombe.edu/*",
+      "https://*.github.io/*"
+    ]
+  },
+  
+  "url_handling": {
+    "matches": [
+      {
+        "origin": "https://cslacolombe.edu"
+      }
+    ]
+  },
+  
+  "update_url": "https://cslacolombe.edu/manifest.json"
+}
